@@ -1,0 +1,4 @@
+Threads: 4
+TimeLimit: 120
+OptimalityTol: 1e-2
+SoftMemLimit: 8
