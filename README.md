@@ -1,4 +1,4 @@
-中文：
+# **中文：**
 # 多农机协同覆盖路径规划
 
 本项目实现了一种双层协同架构的多农机作业路径规划方案。上层基于改进 LS-MCPP 算法完成多收割机全局覆盖路径规划，通过温度机制优化与采样策略改进提升全局探索能力；下层基于 MATS-LP 算法实现多运粮车动态对接路径规划，通过步长触发的预警机制实现运粮车与收割机的时序协同匹配。
@@ -127,7 +127,7 @@ pip3 install -r 实验二/core_LSMCPP4/requirements.txt
 
 ---
 
-ENGLISH:
+# **ENGLISH:**
 # Multi-AGV Collaborative Coverage Path Planning
 
 This project implements a two-layer collaborative architecture for multi-AGV path planning. The upper layer employs the improved LS-MCPP algorithm to complete global coverage path planning for multiple harvesters, enhancing global exploration through temperature mechanism optimization and sampling strategy improvement. The lower layer utilizes the MATS-LP algorithm to implement dynamic docking path planning for multiple grain transport vehicles, achieving temporal collaborative matching between transport vehicles and harvesters through a step-triggered early-warning mechanism.
