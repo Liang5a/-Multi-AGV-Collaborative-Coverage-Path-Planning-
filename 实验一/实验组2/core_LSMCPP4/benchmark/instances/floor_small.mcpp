@@ -1,0 +1,5 @@
+map: floor_small
+root: [[0,0], [9,9]]
+weighted: False
+weight_seed: 0
+incomplete: False

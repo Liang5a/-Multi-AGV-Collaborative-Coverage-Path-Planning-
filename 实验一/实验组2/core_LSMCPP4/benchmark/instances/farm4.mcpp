@@ -1,0 +1,9 @@
+map: farm4
+root: [[0,0], [0,1], [0,2], [0,3]]
+weighted: False
+weight_seed: 0
+incomplete: False
+road_areas:
+  - rows: [36]
+    cols: [22, 38, 54, 70, 86, 102, 118, 134, 150, 166, 182, 198]
+    weight: 0.56
