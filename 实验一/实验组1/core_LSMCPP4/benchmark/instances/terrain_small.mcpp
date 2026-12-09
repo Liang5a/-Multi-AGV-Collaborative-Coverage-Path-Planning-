@@ -1,0 +1,6 @@
+map: terrain_small
+root: [[0,0], [9,9]]
+weighted: True
+weight_seed: 42
+weight_range: [1, 3]
+incomplete: False

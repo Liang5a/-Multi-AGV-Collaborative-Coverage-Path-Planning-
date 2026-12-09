@@ -1,0 +1,5 @@
+map: farm2
+root: [[1,1], [23,23]]
+weighted: False
+weight_seed: 0
+incomplete: False

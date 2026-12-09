@@ -1,0 +1,1 @@
+# Gridmaps module initialization

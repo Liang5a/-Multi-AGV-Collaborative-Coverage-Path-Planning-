@@ -1,0 +1,12 @@
+# core_LSMCPP4 依赖包列表
+# 用于Docker部署和实体机部署
+
+networkx>=3.0
+numpy>=1.21
+scipy>=1.7
+matplotlib>=3.5
+pyyaml>=6.0
+
+# 可选依赖 - 用于高级功能
+# gurobi>=10.0  # 如果使用Gurobi求解器
+# cvxpy>=1.2   # 如果使用CVXPY优化
